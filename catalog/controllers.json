@@ -42,6 +42,7 @@
    "models": [
     "MPC One+"
    ],
+   "screenshot": "https://raw.githubusercontent.com/leirrhea/mpc-lua-scripts/main/docs/screenshots/dupetrack-track-mute.png",
    "docs": "https://github.com/leirrhea/mpc-lua-scripts/blob/main/DupeTrack/README.md"
   },
   {
